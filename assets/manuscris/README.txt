@@ -1,0 +1,1 @@
+Cititorul folosește implicit previzualizarea Google Drive. Pentru a păstra restricțiile de descărcare, nu publicați PDF-ul în acest director. Modul opțional de carte locală este disponibil numai dacă autorul decide să distribuie o copie locală cu numele genetica_culorilor.pdf.
